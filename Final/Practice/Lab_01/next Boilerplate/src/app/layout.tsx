@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  title: "FST Portal | AIUB",
+  title: "AIUB Course Registration System ",
   description: "Faculty of Science & Technology academic workspace",
 };
 
